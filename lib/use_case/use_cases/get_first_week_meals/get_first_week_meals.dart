@@ -9,8 +9,8 @@ class GetFirstWeekMeals implements IGetFirstWeekMeals {
   final MealService _mealService;
 
   const GetFirstWeekMeals({
-    required MealService mealService,
-  }) : _mealService = mealService;
+    required this._mealService,
+  });
 
   @override
   Future<List<MealDto>> executeAsync() async {

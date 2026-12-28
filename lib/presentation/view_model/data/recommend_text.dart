@@ -1,4 +1,4 @@
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:meal_health_verification/l10n/app_localizations.dart';
 import 'package:meta/meta.dart';
 
 @immutable

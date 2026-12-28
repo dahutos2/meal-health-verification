@@ -1,9 +1,9 @@
 import 'dart:collection';
 
 import 'package:fl_chart/fl_chart.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
-import '../../share/colors.dart';
+import '../../share/index.dart';
 
 class HealthPointChart extends StatefulWidget {
   const HealthPointChart({super.key, required this.graphHistoryData});

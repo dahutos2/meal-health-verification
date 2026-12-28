@@ -3,9 +3,9 @@ import 'dart:async';
 import 'dart:typed_data';
 
 import 'package:camera/camera.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:meal_health_verification/l10n/app_localizations.dart';
 
 import '../../../extensions/index.dart';
 import '../../../share/index.dart';

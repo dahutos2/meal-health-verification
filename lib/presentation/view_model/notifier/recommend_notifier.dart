@@ -1,7 +1,7 @@
 import 'dart:math';
 
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
-import 'package:flutter/material.dart';
+import 'package:meal_health_verification/l10n/app_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../use_case/use_cases/index_interface.dart';
 import '../data/index.dart';
@@ -17,16 +17,12 @@ class RecommendNotifier with ChangeNotifier {
   final MealNotifier _meal;
 
   RecommendNotifier({
-    required IGetRecommendLabelRating getRecommendLabelRating,
-    required IGetNewMeal getNewMeal,
-    required IGetLabel getLabel,
-    required IGetDetectObjects getDetectObjects,
-    required MealNotifier meal,
-  })  : _getRecommendLabelRating = getRecommendLabelRating,
-        _getNewMeal = getNewMeal,
-        _getLabel = getLabel,
-        _getDetectObjects = getDetectObjects,
-        _meal = meal;
+    required this._getRecommendLabelRating,
+    required this._getNewMeal,
+    required this._getLabel,
+    required this._getDetectObjects,
+    required this._meal,
+  });
 
   String getLabel(int labelIndex) {
     return _getLabel.execute(labelIndex: labelIndex);

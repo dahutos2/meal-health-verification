@@ -12,8 +12,8 @@ class GetDetectObjects implements IGetDetectObjects {
   final IModelRepository _modelRepository;
 
   const GetDetectObjects({
-    required IModelRepository modelRepository,
-  }) : _modelRepository = modelRepository;
+    required this._modelRepository,
+  });
 
   @override
   Future<List<DetectedObjectDto>> executeAsync(

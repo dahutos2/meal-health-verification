@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:meal_health_verification/l10n/app_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
@@ -17,15 +17,12 @@ void main() {
     );
   }
 
-  testWidgets('画像内にタイトルが表示されていること', (tester) async {
-    // given
+  testWidgets('ホーム画面にタイトルと読み込み中の案内が表示されること', (tester) async {
     await tester.pumpWidget(homeWidget(const HomePage()));
-    await tester.pumpAndSettle(const Duration(seconds: 3));
-    final appBarTextFinder = find.text('〜本日のおすすめ〜');
+    expect(find.text('読み込み中です...'), findsOneWidget);
 
-    // when
-    // then
-    expect(appBarTextFinder, findsOneWidget);
+    await tester.pumpAndSettle(const Duration(seconds: 3));
+    expect(find.text('〜本日のおすすめ〜'), findsOneWidget);
   });
 
   testWidgets('カメラを起動するためのボタンが存在すること', (tester) async {

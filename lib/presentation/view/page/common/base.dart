@@ -1,8 +1,7 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../share/index.dart';
-import '../../widget/common/footer.dart';
-import '../../widget/common/header.dart';
+import '../../widget/common/index.dart';
 
 class BasePage extends StatelessWidget {
   final String? headerTitle;

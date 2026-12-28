@@ -138,7 +138,7 @@ make ml
 
 ### バージョン
 
-- flutter 3.29.3-stable
+- flutter 3.50.4-stable
 
 ### 管理方法
 
@@ -157,58 +157,19 @@ Flutterのバージョン管理に`asdf`を使用する場合、以下の手順�
 brew install asdf
 ```
 
-#### 2. シェルの設定
+#### 2. Flutterのセットアップ
 
-使用しているシェル（bash, zshなど）の設定ファイル（`.bashrc`, `.zshrc`など）に以下を追加します。
+asdf の shims に PATH を通し、プロジェクト直下で実行します。
+Dart は Flutter 同梱版を使用します。
+
 ```bash
-. $(brew --prefix asdf)/libexec/asdf.sh
+asdf plugin add flutter  # 初回のみ
+asdf install flutter
+flutter --version
+dart --version
 ```
 
-#### 3. Flutter/Dartプラグインの追加
-
-`asdf`でFlutterのバージョン管理を行うために、Flutterプラグインを追加します。
-```bash
-asdf plugin-add flutter
-asdf plugin-add dart
-```
-
-#### 4. jqコマンドの追加
-
-jqコマンドは、JSONデータから目的の情報を抽出するのに便利な機能を提供しています。なのでjqを追加します。
-```bash
-brew install jq
-```
-
-#### 5. Flutter/Dartのバージョンのインストール
-
-必要なバージョンのFlutterとDartをインストールします。
-```bash
-asdf install flutter 3.13.4
-asdf install dart 3.1.2
-```
-
-#### 6. グローバルまたはローカルでのバージョンの設定
-
-インストールしたFlutterとDartのバージョンを、グローバルまたはプロジェクトごとにローカルで設定します。
-- グローバルでの設定：
-```bash
-asdf global flutter 3.13.4
-asdf global dart 3.1.2
-```
-- ローカル（プロジェクトごと）での設定：
-```bash
-asdf local flutter 3.13.4
-asdf local dart 3.1.2
-```
-ローカルでの設定を行うと、そのディレクトリに`.tool-versions`というファイルが作成され、</br>
-そのプロジェクトで使用するFlutterのバージョンが指定されます。
-
-#### 7. 他のバージョンのインストールと切り替え
-
-必要に応じて他のバージョンのFlutterをインストールし、</br>
-`asdf global`や`asdf local`コマンドを使用してバージョンを切り替えることができます。
-
-#### 8. IDEの設定
+#### 3. IDEの設定
 
 ##### VS Code
 
@@ -218,9 +179,7 @@ Dart: Flutter Sdk Pathsの箇所で「Add Item」ボタンをクリックして�
 
 ##### Android Studio
 
-Settings > Languages & Frameworks > Flutter > Flutter SDK Pathに以下を設定する
-Settings > Languages & Frameworks > Dart > Dart SDK Pathに以下を設定する</br>
-```
-/Users/{ユーザー名}/.asdf/installs/flutter/{flutterバージョン}
-/Users/{ユーザー名}/.asdf/installs/dart/{dartバージョン}
-```
+Settings > Languages & Frameworks で、以下のパスを設定します。
+
+- Flutter > Flutter SDK Path: `~/.asdf/installs/flutter/3.50.4-stable`
+- Dart > Dart SDK Path: `~/.asdf/installs/flutter/3.50.4-stable/bin/cache/dart-sdk`

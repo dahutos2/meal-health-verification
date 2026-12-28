@@ -8,8 +8,8 @@ class GetLabel implements IGetLabel {
   final ModelService _modelService;
 
   const GetLabel({
-    required ModelService modelService,
-  }) : _modelService = modelService;
+    required this._modelService,
+  });
 
   @override
   String execute({required int labelIndex}) {
