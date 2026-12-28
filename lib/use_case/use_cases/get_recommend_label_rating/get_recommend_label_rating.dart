@@ -9,10 +9,9 @@ class GetRecommendLabelRating implements IGetRecommendLabelRating {
   final ModelService _modelService;
 
   const GetRecommendLabelRating({
-    required MealService mealService,
-    required ModelService modelService,
-  })  : _mealService = mealService,
-        _modelService = modelService;
+    required this._mealService,
+    required this._modelService,
+  });
 
   @override
   Future<int> executeAsync() async {

@@ -7,7 +7,7 @@ import '../api/index.dart';
 class MealRepositorySql implements IMealRepository {
   final DbHelper _dbHelper;
 
-  const MealRepositorySql({required DbHelper dbHelper}) : _dbHelper = dbHelper;
+  const MealRepositorySql({required this._dbHelper});
 
   Meal toMeal(Map<String, dynamic> data) {
     final int? id =

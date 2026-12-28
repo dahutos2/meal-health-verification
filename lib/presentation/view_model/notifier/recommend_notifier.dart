@@ -17,16 +17,12 @@ class RecommendNotifier with ChangeNotifier {
   final MealNotifier _meal;
 
   RecommendNotifier({
-    required IGetRecommendLabelRating getRecommendLabelRating,
-    required IGetNewMeal getNewMeal,
-    required IGetLabel getLabel,
-    required IGetDetectObjects getDetectObjects,
-    required MealNotifier meal,
-  })  : _getRecommendLabelRating = getRecommendLabelRating,
-        _getNewMeal = getNewMeal,
-        _getLabel = getLabel,
-        _getDetectObjects = getDetectObjects,
-        _meal = meal;
+    required this._getRecommendLabelRating,
+    required this._getNewMeal,
+    required this._getLabel,
+    required this._getDetectObjects,
+    required this._meal,
+  });
 
   String getLabel(int labelIndex) {
     return _getLabel.execute(labelIndex: labelIndex);

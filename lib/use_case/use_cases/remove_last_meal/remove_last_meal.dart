@@ -9,8 +9,8 @@ class RemoveLastMeal implements IRemoveLastMeal {
   final IMealRepository _mealRepository;
 
   const RemoveLastMeal({
-    required IMealRepository mealRepository,
-  }) : _mealRepository = mealRepository;
+    required this._mealRepository,
+  });
 
   @override
   Future<MealDto?> executeAsync() async {

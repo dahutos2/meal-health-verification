@@ -9,8 +9,8 @@ class GetMealsByDateRange implements IGetMealsByDateRange {
   final IMealRepository _mealRepository;
 
   const GetMealsByDateRange({
-    required IMealRepository mealRepository,
-  }) : _mealRepository = mealRepository;
+    required this._mealRepository,
+  });
 
   @override
   Future<List<MealDto>> executeAsync({

@@ -13,12 +13,10 @@ class GetNewMeal implements IGetNewMeal {
   final IMealRepository _mealRepository;
 
   const GetNewMeal({
-    required MealService mealService,
-    required ModelService modelService,
-    required IMealRepository mealRepository,
-  })  : _mealService = mealService,
-        _modelService = modelService,
-        _mealRepository = mealRepository;
+    required this._mealService,
+    required this._modelService,
+    required this._mealRepository,
+  });
 
   @override
   Future<MealDto> executeAsync({required int labelIndex}) async {

@@ -11,14 +11,11 @@ class MealNotifier with ChangeNotifier {
   final IRemoveLastMeal _removeLastMeal;
 
   MealNotifier({
-    required IGetFirstWeekMeals getFirstWeekMeals,
-    required IGetMealsByDateRange getMealsByDateRange,
-    required IGetLabel getLabel,
-    required IRemoveLastMeal removeLastMeal,
-  })  : _getFirstWeekMeals = getFirstWeekMeals,
-        _getMealsByDateRange = getMealsByDateRange,
-        _getLabel = getLabel,
-        _removeLastMeal = removeLastMeal {
+    required this._getFirstWeekMeals,
+    required this._getMealsByDateRange,
+    required this._getLabel,
+    required this._removeLastMeal,
+  }) {
     displayList();
   }
 

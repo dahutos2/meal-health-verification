@@ -11,8 +11,8 @@ class ModelService {
   final IModelRepository _repository;
 
   const ModelService({
-    required IModelRepository repository,
-  }) : _repository = repository;
+    required this._repository,
+  });
 
   String getLabel(int labelIndex) {
     final labelTexts = _repository.labelTexts;

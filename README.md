@@ -179,8 +179,7 @@ Dart: Flutter Sdk Pathsの箇所で「Add Item」ボタンをクリックして�
 
 ##### Android Studio
 
-Settings > Languages & Frameworks > Flutter > Flutter SDK Pathに以下を設定する
-Settings > Languages & Frameworks > Dart > Dart SDK Pathに以下を設定する</br>
-```
-/Users/{ユーザー名}/.asdf/installs/flutter/3.50.4-stable/bin/cache/dart-sdk
-```
+Settings > Languages & Frameworks で、以下のパスを設定します。
+
+- Flutter > Flutter SDK Path: `~/.asdf/installs/flutter/3.50.4-stable`
+- Dart > Dart SDK Path: `~/.asdf/installs/flutter/3.50.4-stable/bin/cache/dart-sdk`

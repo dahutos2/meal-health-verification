@@ -8,8 +8,8 @@ class MealService {
   final IMealRepository _repository;
 
   const MealService({
-    required IMealRepository repository,
-  }) : _repository = repository;
+    required this._repository,
+  });
 
   Future<List<Meal>> findFirstWeek() async {
     final DateTime now = DateTime.now();
