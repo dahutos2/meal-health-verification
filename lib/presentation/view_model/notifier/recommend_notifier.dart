@@ -1,7 +1,7 @@
 import 'dart:math';
 
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
-import 'package:flutter/material.dart';
+import 'package:meal_health_verification/l10n/app_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../use_case/use_cases/index_interface.dart';
 import '../data/index.dart';

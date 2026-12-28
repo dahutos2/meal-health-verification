@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 extension ContextExtension on BuildContext {
   bool get isDark => MediaQuery.of(this).platformBrightness == Brightness.dark;

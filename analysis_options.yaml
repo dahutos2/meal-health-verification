@@ -10,8 +10,10 @@
 include: package:flutter_lints/flutter.yaml
 
 analyzer:
-  plugins:
-    - custom_lint
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
 
 linter:
   # このプロジェクトに適用されるlintルールは、

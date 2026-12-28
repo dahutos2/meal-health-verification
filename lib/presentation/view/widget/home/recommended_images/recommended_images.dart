@@ -1,10 +1,10 @@
 import 'package:carousel_slider/carousel_slider.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../view_model/data/index.dart';
 import '../../../share/index.dart';
 import 'recommended_image.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:meal_health_verification/l10n/app_localizations.dart';
 
 class RecommendedImages extends StatefulWidget {
   const RecommendedImages({super.key, required this.recommendImages});
