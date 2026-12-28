@@ -1,10 +1,10 @@
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:meal_health_verification/l10n/app_localizations.dart';
-import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 import '../../page/index.dart';
 import '../../share/index.dart';
-import '../common/footer.dart';
+import '../common/index.dart';
 
 class StartUpCameraArea extends ConsumerWidget {
   const StartUpCameraArea({super.key});

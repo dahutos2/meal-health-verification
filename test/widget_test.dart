@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:meal_health_verification/l10n/app_localizations.dart';
-import 'package:meal_health_verification/presentation/view/widget/home/loading_recommend_image.dart';
+import 'package:meal_health_verification/presentation/view/widget/home/index.dart';
 
 void main() {
   testWidgets('おすすめ画像の読込中は日本語の案内を表示する', (tester) async {
